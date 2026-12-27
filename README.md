@@ -1,11 +1,22 @@
-# LiteReplay
+# LiteReplay Retro Edition 1.0
+
+[下载 Windows x64 完整版](https://github.com/MikaW21/LiteReplay/releases/download/retro-v1.0.0/LiteReplay-Retro-Edition-1.0.zip) · [使用说明](versions/LiteReplay-Retro-Edition-1.0/docs/RETRO_EDITION.md) · [源码与构建](versions/LiteReplay-Retro-Edition-1.0) · [校验值](https://github.com/MikaW21/LiteReplay/releases/tag/retro-v1.0.0)
+
+通过复古桌面的快捷方式或开始菜单打开即时回放、视频剪辑、媒体资源管理器和性能监视器。运行前先从托盘退出旧版，完整解压后双击 bin/windows-x64/LiteReplay.exe。
+
+Retro Edition 基于 Editor Preview 7 开发，工程位于 [versions/LiteReplay-Retro-Edition-1.0](versions/LiteReplay-Retro-Edition-1.0)。仓库根目录保留早期 Editor Preview 4 工程。[GameBox 98](https://github.com/MikaW21/LiteReplay-GameBox-98) 独立发布。
+
+<details>
+<summary>早期 Editor Preview 4 的截图与使用说明</summary>
+
+## LiteReplay Editor Preview 4
 
 **捕捉精彩时刻，在同一个工作区整理与剪辑。**  
 *A lightweight gaming replay and multimedia workspace for Windows.*
 
 LiteReplay 是一款面向 Windows 的轻量化游戏即时回放与多媒体工具。它将即时回放、视频剪辑、媒体库、音频控制和性能监视整合在同一个桌面工作区中。
 
-> 当前展示版本：**LiteReplay 2.0 · Editor Preview 4**  
+> 历史展示版本：**LiteReplay 2.0 · Editor Preview 4**  
 > 平台：Windows x64 · 许可证：MIT
 
 [下载 LiteReplay 2.0 Editor Preview 4](https://github.com/MikaW21/LiteReplay/releases/download/v2.0.0-editor-preview.4/LiteReplay-2.0-Editor4.zip) · [查看全部 Releases](https://github.com/MikaW21/LiteReplay/releases)
@@ -105,3 +116,5 @@ LiteReplay 采用 **MIT License**。请查看仓库中的 `LICENSE` 文件了解
 ---
 
 **LiteReplay — Less Resources. More Moments.**
+
+</details>
